@@ -1,0 +1,70 @@
+html {
+    font-family: "Inter";
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(79, 255, 255, 0.952);
+}
+.container {
+    width: 700px;
+    height: 300px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 4px 6px 6px 1px;
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+h2 {
+    text-align: center;
+    width: 80%;
+}
+.container .boxContainer {
+    align-items: center;
+    gap: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+.container .boxContainer .box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.container .boxContainer .box .letter {
+    font-size: clamp(14px, 5vw, 22px);
+    font-weight: 500;
+}
+.container .boxContainer .box .event {
+    width: 150px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(16px, 5vw, 24px);
+    font-weight: 600;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+@media only screen and (max-width: 750px) {
+    .container {
+        width: 380px;
+        height: auto;
+        padding: 32px 0;
+    }
+    .container .boxContainer {
+        flex-direction: column;
+    }
+}
